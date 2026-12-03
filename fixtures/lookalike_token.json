@@ -1,0 +1,26 @@
+[
+ {
+  "Block": {
+   "Hash": "000000000545e9e8e1ac492e824091cc5013352d71e1f07a2b27bba40b619a84",
+   "Number": "88467944",
+   "Time": "2026-11-30T22:36:36Z"
+  },
+  "Transaction": {
+   "Hash": "53878b56273f58c50f67febcaa94d07435330f16f4e0b8d1804700051f4e544a"
+  },
+  "TransactionStatus": {
+   "Success": true
+  },
+  "Transfer": {
+   "Amount": "500.000000",
+   "CallIndex": "0",
+   "Currency": {
+    "SmartContract": "TR7AjTckQqz6wifAdW8DsbbFr5eXkm8Kqv"
+   },
+   "LogIndex": "0",
+   "Receiver": "TSqXyngMu2y2u1oCi6cwb2Apen2uMN3ofn",
+   "Sender": "TD1X9L9LWn5QnfqzkS3xXD5MSZjrdgFNYQ",
+   "Success": true
+  }
+ }
+]
